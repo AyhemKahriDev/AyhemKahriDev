@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ayhem Kahri — designer and engineer">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="8%" r="70%">
+      <stop offset="0" stop-color="#e3c274" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#e3c274" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#e3c274" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="#0b0d0c"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <path d="M80 236H520" stroke="#e3c274" stroke-opacity=".55"/>
+  <text x="80" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="78" fill="#f2f1ea" letter-spacing="-1">Ayhem Kahri</text>
+  <text x="82" y="204" font-family="'Courier New', monospace" font-size="20" fill="#e3c274" letter-spacing="4">DESIGNER · ENGINEER</text>
+  <text x="82" y="276" font-family="'Courier New', monospace" font-size="16" fill="#8d958a" letter-spacing="2">RUST · TAURI · OFFLINE-FIRST · THREE.JS</text>
+  <circle cx="1080" cy="120" r="76" fill="none" stroke="#e3c274" stroke-opacity=".28"/>
+  <circle cx="1080" cy="120" r="46" fill="none" stroke="#e3c274" stroke-opacity=".16"/>
+  <circle cx="1080" cy="120" r="5" fill="#e3c274"/>
+</svg>
