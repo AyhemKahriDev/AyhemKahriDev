@@ -19,7 +19,7 @@ Ten shipped projects — an arcade, a roguelike, a video factory, a cyber range 
 | **Rulefolio** | 765 evidence-graded rules in 34 chapters, fully offline. | Kotlin · Android |
 | **Troth** | Sealed daily commitments with a partner, offline-first. | Kotlin · Android |
 
-**Also here:** Vellum (local 3D ad studio) · Harf (Arabic root crossword) · Litmuswell (sourced short films) · Marah Alawad's architecture portfolio · game experiments (Gloamguard, Nisyan, SKYLID, ASHFALL, GATE, Thaw) · Defensive publication on proof-carrying agent work.
+**Also here:** Vellum (local 3D ad studio) · Harf (Arabic root crossword) · Litmuswell (sourced short films) · Marah Alawad's architecture portfolio · game experiments (Nisyan, Thaw). Proof-carrying agent research lives inside Agent Foundry.
 
 **Toolbox**  
 `Rust` `Python` `TypeScript` `Kotlin` `Godot` `Tauri` `Electron` `Blender` `FFmpeg` `Docker` `SQLite` `three.js`
